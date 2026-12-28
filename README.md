@@ -1,3 +1,5 @@
+<img src="images/icon.svg" width="128" height="128" alt="PowerLimits icon">
+
 # PowerLimits
 
 A macOS driver for the ASUS ZenBook Pro Duo 15 OLED UX582LR. It sets the processor's power limits for the fan mode, as Windows does. It needs [FanControl](https://github.com/magnaprog/FanControl) and follows its mode.
