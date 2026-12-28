@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="0" y="18" fill="#191919" font-size="15" text-anchor="start" font-weight="600">Power limits of the i9-10980HK in each fan mode</text>
+<rect x="170" y="36" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="188" y="46" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Sustained</text>
+<rect x="270" y="36" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="288" y="46" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Burst</text>
+<path d="M170 84L170 236" stroke="#c2c2c2" stroke-width="1" fill="none"/>
+<text x="170" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0 W</text>
+<path d="M286 84L286 236" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="286" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">30 W</text>
+<path d="M402 84L402 236" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="402" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">60 W</text>
+<path d="M518 84L518 236" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="518" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">90 W</text>
+<path d="M634 84L634 236" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="634" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">120 W</text>
+<path d="M750 84L750 236" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="750" y="254" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">150 W</text>
+<text x="158" y="112" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Quiet</text>
+<path d="M170 94H301.333q4 0 4 4v6q0 4 -4 4H170Z" fill="#257de0" opacity="1"/>
+<text x="313.333" y="105" fill="#191919" font-size="12" text-anchor="start" font-weight="400">35</text>
+<path d="M170 110H340q4 0 4 4v6q0 4 -4 4H170Z" fill="#f47230" opacity="1"/>
+<text x="352" y="121" fill="#191919" font-size="12" text-anchor="start" font-weight="400">45</text>
+<text x="158" y="162" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Standard</text>
+<path d="M170 144H363.2q4 0 4 4v6q0 4 -4 4H170Z" fill="#257de0" opacity="1"/>
+<text x="375.2" y="155" fill="#191919" font-size="12" text-anchor="start" font-weight="400">51</text>
+<path d="M170 160H475.333q4 0 4 4v6q0 4 -4 4H170Z" fill="#f47230" opacity="1"/>
+<text x="487.333" y="171" fill="#191919" font-size="12" text-anchor="start" font-weight="400">80</text>
+<text x="158" y="212" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Performance, full speed</text>
+<path d="M170 194H552.667q4 0 4 4v6q0 4 -4 4H170Z" fill="#257de0" opacity="1"/>
+<text x="564.667" y="205" fill="#191919" font-size="12" text-anchor="start" font-weight="400">100</text>
+<path d="M170 210H688q4 0 4 4v6q0 4 -4 4H170Z" fill="#f47230" opacity="1"/>
+<text x="700" y="221" fill="#191919" font-size="12" text-anchor="start" font-weight="400">135</text>
+<path d="M344 78L344 236" stroke="#666666" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+<text x="344" y="72" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">Without the driver: 45 W</text>
+</svg>

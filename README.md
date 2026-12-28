@@ -11,6 +11,11 @@ A macOS driver for the ASUS ZenBook Pro Duo 15 OLED UX582LR. It sets the process
 | Standard | 51 W | 80 W | 51 to 80 W |
 | Performance, full speed | 100 W | 135 W | 100 to 107 W |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/power-limits-dark.svg">
+  <img alt="Sustained and burst power limits in watts: Quiet 35 and 45, Standard 51 and 80, Performance and full speed 100 and 135. Without the driver both are 45." src="images/power-limits.svg">
+</picture>
+
 The numbers come from a thermal table in the BIOS (`IETM.GDDV`), which macOS does not read. Without the driver the processor stays at 45 W, even for short bursts. `PowerSustained` and `PowerBurst` show the limits in watts.
 
 - The driver sets the limits when it reads or changes the fan mode, and again after wake. After a start the 45 W stay until a program asks for the mode.
