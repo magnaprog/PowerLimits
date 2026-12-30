@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kevin Lee. Licensed under the GNU GPL v3. See LICENSE.
+
 // Power limits of the processor for each fan mode, as Windows sets them.
 #include "Firmware.h"
 #include "HostBridge.h"
